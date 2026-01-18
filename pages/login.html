@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/styles/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Quicksand:wght@300..700&display=swap" rel="stylesheet">
+    <title>Login</title>
+</head>
+<body>  
+    <!--Navbar-->
+    <nav class="navbar">
+        <a href="index.html" class="logo-link">
+            <img src="/images/logo.png" alt="Company Logo" class="logo-img">
+        </a>
+        <a href="index.html">Home</a>
+    </nav>  
+    <!--Main Cotainer-->
+    <main class="main-container">  
+        <!--Two Sections-->      
+        <section class="section-container">
+            <!--Left-->
+            <div class="left-section">
+                <h1>Welcome Back!</h1>
+                <p>Delicious and nutritious protein smoothies crafted with high-quality natural ingredients to fuel your healthy lifestyle.</p>
+                <ul class="checkmark-list">
+                    <li>100% natural ingredients </li>
+                    <li>High protein content </li>
+                    <li>Freshly prepared </li>
+                    <li>Variety of flavors </li>
+                    <li>Balanced nutrition </li>
+                </ul>
+            </div>
+            <!--Right-->
+            <div class="right-section">
+                <!--Tabs-->
+                <div class="tabs">
+                    <button class="login-tab active" >Login</button>
+                    <button class="register-tab" onclick="location.href='register.html'">Register</button>
+                </div>
+                <!--Login Form-->
+                <form class="login-form">
+                    <div class="input-group">
+                        <label for="username">Username:</label>
+                        <input type="text" id="username" placeholder="xxxxxxxx" name="username" required>
+                    </div>
+                    
+                    <div class="input-group">
+                        <label for="password">Password:</label>
+                        <input type="password" id="password" placeholder="••••••••••" name="password" required>
+                    </div>
+                    
+                    <div class="options">                     
+                        <a href="reset.html"> Do not remember password/username</a>
+                    </div>                    
+                    
+                    <button class="login" type="submit">Login</button>
+
+                    <div class="divider">
+                        <span>OR</span>
+                    </div>
+
+                    <div class="login-options">
+                        <button class="login" type="button"><img src="/images/google.png" alt="Google's Logo" class="icon-google"></button>
+                        <button class="login" type="button"><img src="/images/facebook.png" alt="Facebook's Logo" class="icon-facebook"></button>
+                        <button class="login" type="button"><img src="/images/apple.png" alt="Apple's Logo" class="icon-apple"></button>
+                    </div>
+                    
+                </form>
+            </div>            
+        </section>          
+    </main>  
+    <!--Footer-->
+    <footer class="footer">
+        <p>&copy; 2026 Mimi's Protein Shakes. All rights reserved.</p>
+    </footer>    
+</body>
+</html>
